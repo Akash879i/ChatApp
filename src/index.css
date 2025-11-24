@@ -1,0 +1,19 @@
+@import "tailwindcss";
+/* Hide scrollbar but allow scroll */
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.hide-scrollbar {
+  -ms-overflow-style: none;  /* IE and Edge */
+  scrollbar-width: none;     /* Firefox */
+}
+.border1 img{
+  border: 3px solid #07fff3
+}
+.border1 div span{
+  color:#07fff3
+}
+@media (max-width:620px){
+.hidden{
+  display:none;
+}}

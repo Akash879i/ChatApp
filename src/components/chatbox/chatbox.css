@@ -1,0 +1,14 @@
+@media (max-width:700px){
+    .chat-box{
+        width:100%;
+        justify-content:center;
+    }
+    .chat-welcome{
+        display: none;
+    }
+}
+/* @media (max-width:640px){
+    .main{
+
+    }
+} */
